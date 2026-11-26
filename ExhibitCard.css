@@ -1,0 +1,24 @@
+.exhibit-card {
+  display: block;
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.exhibit-card:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(0,0,0,0.08); }
+.exhibit-card-title { font-size: 17px; margin-bottom: 6px; }
+.exhibit-card-meta { font-size: 13px; color: #777; margin-bottom: 10px; }
+.exhibit-card-themes { display: flex; flex-wrap: wrap; gap: 6px; }
+
+.exhibit-card-tag {
+  font-size: 12px;
+  background: #e0e7ff;
+  color: #3730a3;
+  padding: 2px 8px;
+  border-radius: 10px;
+}
+
+.exhibit-card-more { font-size: 12px; color: #999; padding: 2px 4px; }
+.exhibit-card-museum { margin-top: 10px; font-size: 12px; color: #555; }
